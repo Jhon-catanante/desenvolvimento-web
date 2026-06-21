@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Código Vivo — Aprenda programando projetos reais</title>
+<meta name="description" content="Bootcamp de programação onde você aprende construindo produtos reais, não exercícios soltos.">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- TICKER DE COMMITS -->
+<div class="cv-ticker" aria-hidden="true">
+  <div class="cv-ticker-track">
+    <span>git commit -m "modulo-01: cadastro de usuário no ar"</span>
+    <span>git commit -m "modulo-02: dashboard consumindo API real"</span>
+    <span>git commit -m "modulo-03: deploy em produção feito"</span>
+    <span>git commit -m "modulo-04: portfólio publicado"</span>
+    <span>git commit -m "modulo-01: cadastro de usuário no ar"</span>
+    <span>git commit -m "modulo-02: dashboard consumindo API real"</span>
+    <span>git commit -m "modulo-03: deploy em produção feito"</span>
+    <span>git commit -m "modulo-04: portfólio publicado"</span>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="cv-navbar">
+  <div class="cv-navbar-inner">
+    <a class="cv-brand" href="#">Código<span class="cv-brand-dot">.</span>Vivo</a>
+    <button class="cv-nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <div class="cv-nav-links" id="navLinks">
+      <a href="#modulos">módulos</a>
+      <a href="#metodo">método</a>
+      <a href="#depoimentos">resultados</a>
+      <a href="#faq">dúvidas</a>
+      <a href="#planos" class="cv-nav-cta">garantir vaga →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="cv-hero">
+  <div class="cv-hero-inner">
+    <p class="cv-kicker" data-reveal="up">turma de fevereiro — 12 de 40 vagas restantes</p>
+    <h1 class="cv-mega" data-reveal="up">
+      <span class="cv-mega-line">VOCÊ NÃO</span>
+      <span class="cv-mega-line cv-mega-accent">APRENDE</span>
+      <span class="cv-mega-line">LENDO SOBRE</span>
+      <span class="cv-mega-line">PROGRAMAÇÃO.</span>
+    </h1>
+    <div class="cv-hero-bottom" data-reveal="up">
+      <p class="cv-hero-text">Aprende escrevendo código que vira produto. Cada módulo termina com algo no ar — não com um exercício fechado numa pasta.</p>
+      <div class="cv-hero-actions">
+        <a href="#planos" class="cv-btn-mega">Quero começar</a>
+        <a href="#metodo" class="cv-link-underline">Como funciona ↓</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="cv-hero-stats" data-reveal="up">
+    <div class="cv-stat">
+      <span class="cv-stat-num cv-counter" data-target="1240">0</span>
+      <span class="cv-stat-label">alunos formados</span>
+    </div>
+    <div class="cv-stat">
+      <span class="cv-stat-num cv-counter" data-target="87" data-suffix="%">0%</span>
+      <span class="cv-stat-label">empregados em 6 meses</span>
+    </div>
+    <div class="cv-stat">
+      <span class="cv-stat-num cv-counter" data-target="4">0</span>
+      <span class="cv-stat-label">produtos reais no ar</span>
+    </div>
+  </div>
+</header>
+
+<!-- MÓDULOS — LOG, NÃO GRID -->
+<section id="modulos" class="cv-log-section">
+  <p class="cv-kicker cv-kicker-light" data-reveal="up">o que você constrói</p>
+  <h2 class="cv-h2-big" data-reveal="up">Quatro produtos reais.<br>Não quatro listas de exercício.</h2>
+
+  <div class="cv-log">
+    <div class="cv-log-row" data-reveal="left">
+      <span class="cv-log-num">01</span>
+      <div class="cv-log-content">
+        <h3>API de pedidos</h3>
+        <p>Back-end em Node, banco real, autenticação. O que sustenta qualquer produto digital.</p>
+      </div>
+      <span class="cv-log-tag">back-end</span>
+    </div>
+    <div class="cv-log-row" data-reveal="left" data-reveal-delay="1">
+      <span class="cv-log-num">02</span>
+      <div class="cv-log-content">
+        <h3>Painel administrativo</h3>
+        <p>Interface em React consumindo a sua própria API. Dados de verdade, estado de verdade.</p>
+      </div>
+      <span class="cv-log-tag">front-end</span>
+    </div>
+    <div class="cv-log-row" data-reveal="left" data-reveal-delay="2">
+      <span class="cv-log-num">03</span>
+      <div class="cv-log-content">
+        <h3>App com usuários reais</h3>
+        <p>Você convida 10 pessoas pra usar o que construiu. O bug que elas acham, você corrige.</p>
+      </div>
+      <span class="cv-log-tag">produto</span>
+    </div>
+    <div class="cv-log-row" data-reveal="left" data-reveal-delay="3">
+      <span class="cv-log-num">04</span>
+      <div class="cv-log-content">
+        <h3>Deploy e portfólio</h3>
+        <p>Produto no ar, domínio próprio, e o relato técnico que você leva pra entrevista.</p>
+      </div>
+      <span class="cv-log-tag">deploy</span>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section id="metodo" class="cv-method-section">
+  <div class="cv-method-head" data-reveal="up">
+    <p class="cv-kicker">o método</p>
+    <h2 class="cv-h2-big">Teoria do tamanho<br>do problema.<br><span class="cv-accent-text">Nem um byte a mais.</span></h2>
+  </div>
+
+  <div class="cv-method-grid">
+    <div class="cv-method-block" data-reveal="up" data-reveal-delay="0">
+      <span class="cv-method-tag">01 / problema primeiro</span>
+      <p>"Construa um sistema de login" em vez de "assista 40 vídeos sobre autenticação".</p>
+    </div>
+    <div class="cv-method-block cv-method-block-accent" data-reveal="up" data-reveal-delay="1">
+      <span class="cv-method-tag">02 / mentoria em código</span>
+      <p>Revisão linha a linha do que você escreveu, com instrutor que já trabalhou no que está te ensinando.</p>
+    </div>
+    <div class="cv-method-block" data-reveal="up" data-reveal-delay="2">
+      <span class="cv-method-tag">03 / sempre no ar</span>
+      <p>Sem TCC no final do curso. Cada etapa já é um link que você pode mandar pra alguém.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LOGOS -->
+<section class="cv-logos-section" data-reveal="up">
+  <p class="cv-logos-label">alunos saíram daqui pra times em</p>
+  <div class="cv-logos-row">
+    <span>Nubank</span><span>iFood</span><span>Stone</span><span>Mercado Livre</span><span>QuintoAndar</span>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS — MARQUEE -->
+<section id="depoimentos" class="cv-testi-section">
+  <p class="cv-kicker cv-kicker-light" data-reveal="up">quem já passou</p>
+  <h2 class="cv-h2-big" data-reveal="up">Resultado é o que sobra<br>depois do curso acabar.</h2>
+</section>
+
+<div class="cv-marquee" aria-hidden="false">
+  <div class="cv-marquee-track">
+    <div class="cv-testi-card">
+      <p>"Saí de analista de suporte pra dev júnior em 5 meses. O que pesou na entrevista foi mostrar os 4 projetos no ar, não um certificado."</p>
+      <strong>Marina Souza</strong><span>Dev Júnior, fintech</span>
+    </div>
+    <div class="cv-testi-card">
+      <p>"Já tinha tentado outros dois cursos e travava sempre no mesmo ponto: nunca saía nada de verdade. Aqui o primeiro módulo já termina com link pra mandar pro grupo da família."</p>
+      <strong>Rafael Prado</strong><span>Trocou de carreira aos 34</span>
+    </div>
+    <div class="cv-testi-card">
+      <p>"A mentoria em cima do meu código, não de um código de exemplo, foi o que fez a ficha cair de verdade."</p>
+      <strong>Julia Chen</strong><span>Dev Full-Stack</span>
+    </div>
+    <div class="cv-testi-card">
+      <p>"Saí de analista de suporte pra dev júnior em 5 meses. O que pesou na entrevista foi mostrar os 4 projetos no ar, não um certificado."</p>
+      <strong>Marina Souza</strong><span>Dev Júnior, fintech</span>
+    </div>
+    <div class="cv-testi-card">
+      <p>"Já tinha tentado outros dois cursos e travava sempre no mesmo ponto: nunca saía nada de verdade. Aqui o primeiro módulo já termina com link pra mandar pro grupo da família."</p>
+      <strong>Rafael Prado</strong><span>Trocou de carreira aos 34</span>
+    </div>
+  </div>
+</div>
+
+<!-- PLANOS — BLOCO LIME -->
+<section id="planos" class="cv-price-block">
+  <div class="cv-price-inner" data-reveal="up">
+    <p class="cv-kicker cv-kicker-dark">investimento</p>
+    <h2 class="cv-h2-huge">R$197<span>/mês</span></h2>
+    <p class="cv-price-sub">6 meses. Um plano. Sem letra miúda.</p>
+
+    <ul class="cv-price-list">
+      <li>4 módulos, 4 produtos reais no ar</li>
+      <li>Mentoria semanal em código</li>
+      <li>Comunidade de alunos e ex-alunos</li>
+      <li>Suporte direto com instrutores</li>
+      <li>Garantia de 7 dias</li>
+    </ul>
+
+    <a href="#" class="cv-btn-dark">Garantir minha vaga</a>
+    <p class="cv-price-note">restam 12 vagas para a turma de fevereiro</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="cv-faq-section">
+  <p class="cv-kicker cv-kicker-light" data-reveal="up">dúvidas</p>
+  <h2 class="cv-h2-big" data-reveal="up">Antes de perguntar no chat</h2>
+
+  <div class="cv-faq-list">
+    <details class="cv-faq-item" data-reveal="up">
+      <summary>Preciso saber programar antes de começar?</summary>
+      <p>Não. O módulo 01 parte do zero absoluto — mas o ritmo é rápido porque você está resolvendo um problema real desde a primeira semana, não fazendo exercícios de aquecimento.</p>
+    </details>
+    <details class="cv-faq-item" data-reveal="up">
+      <summary>Quanto tempo por semana eu preciso dedicar?</summary>
+      <p>Recomendamos de 8 a 10 horas semanais. Os encontros de mentoria são gravados, então dá pra acompanhar com horário flexível.</p>
+    </details>
+    <details class="cv-faq-item" data-reveal="up">
+      <summary>E se eu travar no meio do módulo?</summary>
+      <p>Você manda seu código (não um print) pro canal de suporte e recebe retorno de um instrutor em até 24h, direto em cima do que você escreveu.</p>
+    </details>
+    <details class="cv-faq-item" data-reveal="up">
+      <summary>Tem certificado?</summary>
+      <p>Sim, mas o que carrega peso de verdade são os 4 projetos no ar com link público — é isso que mostramos pra te preparar pra entrevista técnica.</p>
+    </details>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cv-cta-final">
+  <h2 class="cv-mega-small" data-reveal="up">SUA PRÓXIMA LINHA<br>DE CÓDIGO PODE SER<br><span class="cv-accent-text">A PRIMEIRA DE UM<br>PRODUTO REAL.</span></h2>
+  <a href="#planos" class="cv-btn-mega" data-reveal="up">Garantir minha vaga</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="cv-footer">
+  <div class="cv-footer-top">
+    <span class="cv-brand">Código<span class="cv-brand-dot">.</span>Vivo</span>
+    <div class="cv-footer-links">
+      <a href="#modulos">módulos</a>
+      <a href="#metodo">método</a>
+      <a href="#planos">planos</a>
+      <a href="mailto:contato@codigovivo.com.br">contato</a>
+    </div>
+  </div>
+  <p class="cv-footer-bottom">© 2026 Código Vivo. Projeto fictício criado para fins de portfólio.</p>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
